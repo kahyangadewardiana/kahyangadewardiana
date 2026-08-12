@@ -57,8 +57,6 @@ I mainly focus on **Back-End Development**, especially building REST APIs and wo
 
 # 📊 GitHub Stats
 
-<p align="center">
-
 <img src="https://github-readme-stats.shion.dev/api?username=kahyangadewardiana&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false" />
 
 <br/>
@@ -69,9 +67,6 @@ I mainly focus on **Back-End Development**, especially building REST APIs and wo
 
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=kahyangadewardiana&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
 
-</p>
-
----
 
 ### 👀 Profile Views
 
